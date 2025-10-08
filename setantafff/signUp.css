@@ -1,0 +1,18 @@
+a {
+    text-decoration: none;
+}
+header {
+    background-color: black;
+}
+header a {
+    background-color: aliceblue;
+    color: black;
+}
+main a {
+    background-color: orange;
+    color: whitesmoke;
+}
+div {
+    background-color: blanchedalmond;
+    width: 500px;
+}

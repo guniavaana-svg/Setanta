@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+h1 {
+    color: #444;
+    text-align: center;
+    /* text-align: end;
+    text-align: left;
+    text-align: right;
+    text-align: start;
+    text-align: justify;--ტექსტის გასწორება ბლოკში*/
+    text-decoration: line-through;
+    /* text-decoration: overline;
+    text-decoration: underline;
+    text-decoration:none */
+    letter-spacing: 10px;
+    word-spacing: 20px;
+    text-shadow: 3px 3px 3px #444;
+}
+/* ხაზებს შორის დაშორება */
+p {
+    line-height: 1.5;
+    /* აბზაცი */
+    text-indent: 50px;
+    /* უწყვეტი სტრიქონი */
+    white-space: nowrap;
+    /*  */
+    text-transform: uppercase;
+    /* text-transform: capitalize;
+    text-transform: lowercase; */
+}

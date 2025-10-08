@@ -1,0 +1,58 @@
+a {
+    text-decoration: none;
+}
+.header_nav_block {
+    background-color: black;
+}
+.header_nav a {
+    color: aliceblue;
+}
+.sign_up_buttton {
+    color: black;
+    background-color: orange;
+}
+.language_picker a {
+    color: aliceblue;
+}
+.exploreButton,
+.signUpButton {
+    background-color: rgb(123, 230, 123);
+    color: aliceblue;
+}
+.header_item_2,
+.header_item_2 a {
+    color: aliceblue;
+    background-color: rgb(113, 113, 194);
+}
+.main_item_1 {
+    background-color: black;
+    color: aliceblue;
+}
+.main_item_3 {
+    color: aliceblue;
+    background-color: rgb(228, 95, 95);
+}
+.main_item_3 h1,
+.main_item_3 h2 {
+    color: black;
+}
+.main_item_3 a {
+    color: orange;
+}
+.main_item_4 {
+    background-color: orange;
+}
+.main_item_4 a {
+    color: black;
+}
+.main_item_5 a {
+    color: orange;
+}
+footer,
+footer a {
+    background-color: black;
+    color: rgb(82, 79, 79);
+}
+.footer_nav a {
+    color: aliceblue;
+}
